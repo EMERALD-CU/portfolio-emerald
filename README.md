@@ -3,7 +3,7 @@
 A modern, interactive personal portfolio website built to showcase my professional journey, skills, and technical expertise in Data Science, Data Analytics, and Web Development.
 
 ## 🚀 Live Demo
-> **[Insert Your Vercel Live Link Here]**
+> **[[https://emeraldalphante.vercel.app/](https://emeraldalphante.vercel.app/)]**
 
 ## 🛠️ Tech Stack & Architecture
 This repository is developed with a focus on clean architecture, responsive design, and modern web standards:
