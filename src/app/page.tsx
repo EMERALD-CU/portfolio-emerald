@@ -23,10 +23,10 @@ export default function Home() {
             Emerald Alphante Reirezqi
           </h1>
           <h2 className="text-3xl md:text-4xl font-bold text-slate-600 mb-6 leading-tight">
-            Data Science Student
+            Data Science Enthusiast
           </h2>
           <p className="text-lg text-slate-600 mb-10 max-w-2xl leading-relaxed">
-            Data Science student integrating 4+ years of manufacturing and logistics experience with analytical expertise. Focused on transforming complex supply chain data into efficient, predictive technological solutions.
+            A data enthusiast leveraging 4+ years of background in manufacturing and logistics to drive data-informed decisions. Passionate about uncovering insights and optimizing systems through advanced analytics and modern technology.
           </p>
           <div className="flex gap-4">
             <Link href="#projects" className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-colors flex items-center gap-2">
