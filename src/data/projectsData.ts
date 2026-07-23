@@ -105,11 +105,11 @@ export const projectsData = [
         This project perfectly marries data engineering with strategic business analytics. Technically, it demonstrates the ability to build a seamless end-to-end pipeline—from raw data extraction and Star Schema modeling in MySQL via Pentaho, to executive visualization in Power BI. Commercially, the analysis successfully translates complex health and lifestyle metrics into actionable, highly targeted insurance strategies that not only protect the company's future financial liabilities but also promote proactive customer wellness.
        
         `,
-    link: ""
+    link: "https://canva.link/l69nri2sd1mivga"
   },
   {
     id: 3,
-    title: " E-Commerce Performance Analysis: Amazon Sale Report",
+    title: "E-Commerce Performance Analysis: Amazon Sale Report",
     category: "Data Visualization",
     tech: ["Tools: ", "Python", " | ", "Excel"],
     color: "bg-blue-100 text-blue-700",
@@ -164,11 +164,11 @@ export const projectsData = [
         This project demonstrates a strong commercial awareness by translating raw e-commerce data into concrete business actions. By systematically organizing data (ERD & Normalization) and identifying core revenue drivers, the analysis provides clear directives for inventory prioritization, targeted marketing, and customer retention. It proves that maintaining operational efficiency and focusing resource allocation on core markets are just as critical to sustaining e-commerce success as top-line sales growth.
        
         `,
-    link: ""
+    link: "https://github.com/EMERALD-CU/amazon-sales-analysis.git"
   },
   {
     id: 4,
-    title: "Machine Learning for Predictive Maintenance",
+    title: "Optimizing Manufacturing Costs and Resource Allocation via Genetic Algorithms",
     category: "Machine Learning",
     tech: ["Tools: ", "Python", " | ", "Excel"],
     color: "bg-blue-100 text-blue-700",
@@ -203,7 +203,7 @@ export const projectsData = [
         This project bridges the gap between complex computational logic and practical industrial applications. By successfully deploying Genetic Algorithms to solve tangible manufacturing bottlenecks, it demonstrates a strong capability in operations research, algorithmic problem-solving, and process optimization. The ability to model real-world constraints into mathematical fitness functions highlights a deep understanding of how advanced numerical methods can directly drive operational efficiency and cost reduction in a business setting.
        
         `,
-    link: ""
+    link: "https://ga-optimization-emerald.streamlit.app/"
   },
   {
     id: 5,
@@ -233,14 +233,15 @@ export const projectsData = [
         <strong>4. Key Findings</strong>
         The deployment of the classification model yielded highly reliable predictive outcomes:
 
-            - The Decision Tree model successfully classified users' digital well-being levels, achieving an outstanding 93% accuracy rate.
-            - The model's reliability was rigorously validated using the F1-score metric, proving its precision and recall capabilities, ensuring the model remains highly accurate even if the dataset classes are imbalanced.
-            - The model effectively maps the intersection between screen time/interaction patterns and mental health. This serves as a foundational analytical tool that can be utilized by tech companies or healthcare providers to develop personalized digital wellness applications.
-        
+            - The Decision Tree model successfully classified users' digital well-being levels, achieving an outstanding 94% accuracy rate.
+            - The model's reliability was rigorously validated using the F1-score metric (achieving 0.96 for the positive class), proving its precision and recall capabilities even in nuanced behavioral datasets.
+            - Model analysis revealed that Sleep Quality and Stress Level are the strongest predictors of user happiness, heavily outweighing mere screen time duration.
+            - The analysis effectively debunked the myth of absolute digital detox; the data demonstrated that users maintaining a balanced and moderated social media presence scored higher on the happiness index than those completely isolated.
+
         <strong>5. Key Takeaways</strong>
         This project highlights a strong proficiency in predictive modeling and supervised learning workflows. From data wrangling with Pandas to model deployment and evaluation using Scikit-Learn, it demonstrates a deep understanding of classification algorithms and performance validation (F1-score). Furthermore, it showcases the ability to apply data science techniques to solve impactful, real-world behavioral and psychological challenges.
         `,
-    link: ""
+    link: "https://github.com/EMERALD-CU/predicting-user-happiness.git"
   },
   {
     id: 6,
