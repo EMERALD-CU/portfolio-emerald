@@ -9,35 +9,35 @@ export const projectsData = [
     shortDesc: "Interactive visualizations of global macroeconomic analysis based on countries' nominal GDP data.",
     fullDesc: 
         `<strong>1. Project Overview</strong>
-        This macroeconomic analytics project presents a comprehensive evaluation of the global nominal Gross Domestic Product (GDP) distribution. The primary focus is to map absolute economic disparities between developed and developing countries and identify growth trends across various regions. Additionally, the project conducts a specific benchmarking analysis to evaluate Indonesia's strategic position within the Asia-Pacific economic constellation.
+        A macroeconomic analysis that maps the gaps in global nominal GDP and regional growth trends, and highlights Indonesia’s strategic economic position in the Asia-Pacific region.
 
         <strong>2. Problem Statement</strong>
         This analysis is designed to address the following strategic questions:
            
-            - What is the extent of the wealth accumulation disparity (Nominal GDP) between developed and developing countries?
-            - Which countries exhibit positive anomalies by experiencing the fastest economic ranking surges globally?
-            - How does Indonesia's nominal economic strength compare head-to-head with its neighboring countries in the Asia-Pacific region?
+            1). What is the extent of the wealth accumulation disparity (Nominal GDP) between developed and developing countries?
+            2). Which countries exhibit positive anomalies by experiencing the fastest economic ranking surges globally?            
+            3). How does Indonesia's nominal economic strength compare head-to-head with its neighboring countries in the Asia-Pacific region?
 
         <strong>3. Methodology</strong>
         This project was executed using an end-to-end data pipeline approach, encompassing:
 
-            <strong>- Data Ingestion:</strong> Utilizing web scraping techniques with Python to extract raw global macroeconomic data (based on IMF projections) from credible public sources.
-            <strong>- Data Preprocessing:</strong> Leveraging Microsoft Excel for data cleaning, format normalization, missing value handling, and table restructuring to prepare the raw data for the analytics phase.
+            <strong>- Data Ingestion:</strong> Using web scraping techniques.
+            <strong>- Data Preprocessing:</strong> Using Microsoft Excel for data cleaning, format normalization, handling missing values, and restructuring tables to prepare the raw data for the analysis phase.            
             <strong>- Data Visualization:</strong> Designing an interactive executive dashboard in Tableau to present key metric comparisons, comparative proportion charts (treemaps), GDP competition bar charts, and global geospatial mapping.
 
         <strong>4. Key Findings</strong>
-        Based on the exploration of macroeconomic data visualizations, this analysis yields several crucial insights:
+        Based on the visualization of macroeconomic data, this analysis yields four key insights:
 
-        1) There is a massive total GDP gap between developed and developing countries. The analysis reveals a structural irony: although the quantity of developing countries is three times larger (150 countries) than that of developed nations (42 countries), global wealth accumulation remains absolutely dominated by developed countries (87.9 million vs. 28.9 million).
+        1). Developed countries overwhelmingly dominate global wealth (87.9 million vs. 28.9 million), even though the number of developing countries exceeds that of developed countries by a ratio of 150 to 42.
         
-        2) The top 10 global economies are predominantly dominated by developed nations (such as the US, Germany, Japan, and the UK). Furthermore, the bar chart visualization illustrates that the GDP value gaps between ranks within this Top 10 cohort are excessively wide (e.g., the massive margin between the United States at the top and China, along with the countries below them).
+        2). The world’s leading economies are dominated by developed countries, with a very wide GDP gap among the top-ranked nations.
         
-        3) The fastest economic rank acceleration trends occur exclusively within the developing countries group. This phenomenon is dominated by nations ranked 60th and below (such as Zimbabwe, Kyrgyzstan, Haiti, and Ghana), indicating high volatility and aggressive percentage growth potential in small-to-medium-scale economies.
+        3). The fastest-rising rankings occur exclusively in developing countries (ranks 60 and below), indicating high growth potential despite smaller nominal increases.
         
-        4) Through a head-to-head comparison with 10 neighboring and regional countries (India, Australia, Singapore, Thailand, Philippines, Vietnam, Malaysia, Papua New Guinea, Timor-Leste, and Palau), Indonesia's nominal GDP stands firmly in 3rd place. This power map confirms that Indonesia only trails regional giants like India and Australia, successfully maintaining a significant lead over its peers in the Southeast Asian region.
+        4). Compared to 10 countries in the same region, Indonesia firmly holds the 3rd rank in nominal GDP, trailing only India and Australia.
 
         <strong>5. Key Takeaways</strong>
-        This project demonstrates that the global economic architecture remains heavily centralized around a few developed nations that monopolize wealth, despite the numerical advantage of developing countries. The extreme disparity within the Top 10 highlights a high barrier to entry for becoming an economic superpower. Nevertheless, the primary driver for growth acceleration is currently fueled by developing countries in the lower-middle ranks. On a regional level, these comparative metrics clearly validate Indonesia's status as one of the three major economic pillars in the region, highlighting its fundamental competitiveness within the Asia-Pacific geopolitical landscape.
+        While global wealth remains monopolized by a few developed nations with steep barriers to top-tier economic status, lower-ranking developing countries now drive the world's fastest growth. Regionally, the analysis solidifies Indonesia as a top-three economic pillar with strong fundamental competitiveness in the Asia-Pacific.
 
         `,
     link: "https://public.tableau.com/app/profile/emerald.alphante.reirezqi/viz/GDPNominalNegara/Dashboard1?publish=yes"
