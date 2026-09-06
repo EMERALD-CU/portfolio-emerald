@@ -52,7 +52,7 @@ export default function Home() {
                 I am a Data Science student with over 4 years of practical experience in the manufacturing industry (Production & Logistics). Working directly with supply chain processes has given me a unique perspective on real-world business efficiency challenges in the field.
               </p>
               <p className="text-slate-600 leading-relaxed mb-6">
-                Through this digital space, I document my journey in integrating industry-specific knowledge with analytical expertise. The portfolio below showcases a diverse range of my work: from extracting actionable business insights, designing data visualizations, and developing this independent website, to building machine learning models for predictive analytics. I am well-prepared to bring this collaborative approach to roles such as Business Analyst, Data Analyst, or Data Scientist.
+                I have documented several projects I’ve worked on related to data analysis, data visualization, machine learning models, and mobile app development.
               </p>
               <div className="mt-8 pt-8 border-t border-slate-100">
                 <h3 className="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-4">
@@ -61,11 +61,11 @@ export default function Home() {
                 <div className="flex flex-wrap gap-2.5">
                   {[
                     // Programming & Database
-                    "Python", "SQL", "TypeScript", 
-                    // Data Analytics & BI
-                    "Power BI", "Tableau", "Excel", "RapidMiner",
+                    "Python", "SQL", 
+                    // Data & BI
+                    "Power BI", "Tableau", "Excel",
                     // Development & Environment
-                    "Google Colaboratory", "GitHub", "Next.js", "Tailwind CSS",
+                    "GitHub",
                     // Design & Prototyping
                     "Figma", "Canva",
                     // Core Expertise
@@ -85,7 +85,7 @@ export default function Home() {
               {/* Tempat foto profil */}
               <div className="w-72 h-72 bg-slate-200 rounded-2xl rotate-3 shadow-lg border-4 border-white relative overflow-hidden transition-transform hover:rotate-0 duration-500">
                 <Image 
-                  src="/profile.png"
+                  src="/profile.jpeg"
                   alt="Foto Profil Emerald"
                   fill
                   className="object-cover"
