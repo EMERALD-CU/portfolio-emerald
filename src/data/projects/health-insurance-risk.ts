@@ -35,6 +35,6 @@ An end-to-end data engineering and business intelligence solution designed to ev
 
 <strong>5. Key Takeaways</strong>
 Combines ETL engineering and dimensional modeling with commercial underwriting strategy—demonstrating how clean data architecture directly enables proactive risk management.`,
-  link: "https://canva.link/l69nri2sd1mivga",
+  link: "/docs/Health_Insurance_Risk_Analysis.pdf",
   linkLabel: "View Case Study Deck",
 };
