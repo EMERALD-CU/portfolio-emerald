@@ -1,18 +1,18 @@
 # Personal Portfolio | Emerald Alphante Reirezqi
 
-A modern, interactive personal portfolio website built to showcase my professional journey, skills, and technical expertise in Data Science, Data Analytics, and Web Development.
+A modern, interactive personal portfolio website built to showcasing projects and experience in Data Science, Data Analytics, Business Intelligence, and Software Development.
 
-## 🚀 Live Demo
-> **[[https://emeraldalphante.vercel.app/](https://emeraldalphante.vercel.app/)]**
+## Live Demo
+> **[https://emeraldalphante.vercel.app/](https://emeraldalphante.vercel.app/)**
 
-## 🛠️ Tech Stack & Architecture
+## Tech Stack & Architecture
 This repository is developed with a focus on clean architecture, responsive design, and modern web standards:
 - **Framework:** Next.js (React)
 - **Styling:** Tailwind CSS
 - **Language:** TypeScript
 - **Deployment:** Vercel
 
-## 💻 Getting Started (Local Development)
+## Getting Started
 
 To clone and run this project locally on your machine, follow these steps:
 
@@ -40,7 +40,7 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 5. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 ## 📬 Contact & Connect
-- **LinkedIn:** [emerald-ar](http://www.linkedin.com/in/emerald-ar)
+- **LinkedIn:** [emerald-ar](https://www.linkedin.com/in/emerald-ar)
 - **Email:** emeraldalphanter@gmail.com
 
 ---
